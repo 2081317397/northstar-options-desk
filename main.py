@@ -55,7 +55,7 @@ COINS = [("BTC", "XBTUSD", 1000.0, 0.01), ("ETH", "ETHUSD", 100.0, 0.1)]
 EXPIRIES = ["08JAN27", "15JAN27", "22JAN27", "29JAN27"]
 LEG_FRAC = 0.004        # premium budget per Deribit leg, equity fraction
 MAX_PREMIUM_FRAC = 0.015
-US_SYMBOL = "SPY270115C00620000"   # SPY 15 Jan 2027 $620 call, limit-capped
+US_SYMBOL = "SPY270115C00770000"   # SPY 15 Jan 2027 $770 call, limit-capped
 US_LIMIT = "5.00"
 
 
